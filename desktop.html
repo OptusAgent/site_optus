@@ -1,0 +1,677 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="pt-BR"><head><meta charset="utf-8"/><meta content="width=device-width, initial-scale=1.0" name="viewport"/><meta content="web_standard" name="shell-type"/><link href="https://fonts.googleapis.com" rel="preconnect"/><link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/><link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&amp;family=Space+Grotesk:wght@500;600;700&amp;display=swap" rel="stylesheet"/><link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@24,400,0,0" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/><style>@layer base{html,body{margin:0;padding:0;}body{overscroll-behavior:none;}main>:first-child{margin-top:0!important;}main>:last-child{margin-bottom:0!important;}}::-webkit-scrollbar{display:none;}</style><script src="https://cdn.tailwindcss.com"></script><script id="tailwind-config">tailwind.config={darkMode:"class",theme:{extend:{colors:{"on-secondary":"#00354a","tertiary-fixed":"#6ffbbe","primary":"#c0c1ff","inverse-on-surface":"#2c303b","on-surface-variant":"#c7c4d7","outline":"#908fa0","primary-fixed":"#e1e0ff","surface-dim":"#0f131d","primary-fixed-dim":"#c0c1ff","secondary-container":"#00a6e0","inverse-surface":"#dfe2f1","on-tertiary-container":"#000703","on-secondary-fixed-variant":"#004c69","on-tertiary-fixed":"#002113","on-tertiary":"#003824","secondary-fixed":"#c4e7ff","on-primary":"#1000a9","secondary":"#7bd0ff","on-error-container":"#ffdad6","on-error":"#690005","on-tertiary-fixed-variant":"#005236","surface-container":"#1c1f2a","surface-container-low":"#171b26","surface":"#0f131d","inverse-primary":"#494bd6","tertiary":"#4edea3","on-primary-container":"#0d0096","on-primary-fixed":"#07006c","tertiary-container":"#00885d","surface-variant":"#313540","error-container":"#93000a","surface-bright":"#353944","on-surface":"#dfe2f1","background":"#0f131d","surface-container-lowest":"#0a0e18","surface-container-high":"#262a35","on-background":"#dfe2f1","on-secondary-container":"#00374d","primary-container":"#8083ff","outline-variant":"#464554","secondary-fixed-dim":"#7bd0ff","error":"#ffb4ab","surface-container-highest":"#313540","on-primary-fixed-variant":"#2f2ebe","surface-tint":"#c0c1ff","tertiary-fixed-dim":"#4edea3","on-secondary-fixed":"#001e2c"},borderRadius:{DEFAULT:"0.25rem",lg:"0.5rem",xl:"0.75rem",full:"9999px"},spacing:{"space-sm":"0.5rem",margin:"2.5rem","margin-mobile":"1.25rem","space-xl":"2.5rem","space-md":"1rem","space-lg":"1.5rem","gutter-mobile":"1rem","space-xs":"0.25rem",gutter:"1.5rem","space-2xl":"4rem"},fontFamily:{"label-mono":["Space Grotesk"],"label-ui":["Inter"],"headline-xl-mobile":["Space Grotesk"],"display-hero":["Space Grotesk"],"display-hero-mobile":["Space Grotesk"],"headline-sm":["Space Grotesk"],"body-lg":["Inter"],"body-sm":["Inter"],"headline-lg":["Space Grotesk"],"body-base":["Inter"],"headline-xl":["Space Grotesk"]},fontSize:{"label-mono":["12px",{lineHeight:"16px",letterSpacing:"0.08em",fontWeight:"600"}],"label-ui":["14px",{lineHeight:"20px",fontWeight:"500"}],"headline-xl-mobile":["28px",{lineHeight:"36px",letterSpacing:"-0.01em",fontWeight:"600"}],"display-hero":["56px",{lineHeight:"64px",letterSpacing:"-0.03em",fontWeight:"700"}],"display-hero-mobile":["36px",{lineHeight:"44px",letterSpacing:"-0.02em",fontWeight:"700"}],"headline-sm":["20px",{lineHeight:"28px",letterSpacing:"-0.01em",fontWeight:"500"}],"body-lg":["18px",{lineHeight:"28px",fontWeight:"400"}],"body-sm":["13px",{lineHeight:"20px",fontWeight:"400"}],"headline-lg":["30px",{lineHeight:"38px",letterSpacing:"-0.02em",fontWeight:"600"}],"body-base":["15px",{lineHeight:"24px",fontWeight:"400"}],"headline-xl":["40px",{lineHeight:"48px",letterSpacing:"-0.02em",fontWeight:"600"}]}}}};</script></head><body class="bg-background font-body-base text-body-base text-on-background min-h-screen selection:bg-secondary selection:text-on-secondary"><header class="fixed top-0 left-0 right-0 w-full z-50 bg-surface/85 backdrop-blur-xl shadow-[0_1px_8px_rgba(0,0,0,0.4)]"><div class="h-20 max-w-7xl mx-auto px-margin flex items-center justify-between gap-space-md"><div class="flex items-center gap-space-sm"><div class="w-10 h-10 rounded-xl bg-surface-container-high flex items-center justify-center text-secondary shadow-[0_0_20px_rgba(123,208,255,0.2)]"><span class="material-symbols-outlined text-[24px]">hub</span></div><div class="flex flex-col"><span class="font-headline-sm text-headline-sm text-on-surface tracking-tight leading-none">OPTUS<span class="text-secondary">.AGENT</span></span><span class="font-label-mono text-label-mono text-outline uppercase tracking-wider text-[10px]">Enterprise Neural AI</span></div></div><nav class="hidden xl:flex items-center gap-space-xs" data-active-classes="bg-surface-container text-secondary font-semibold rounded-lg"><a class="px-space-sm py-space-xs rounded-lg text-on-surface-variant hover:text-on-surface hover:bg-surface-container-high transition-all font-label-ui text-label-ui" data-path="inicio" href="#">Início</a><a class="px-space-sm py-space-xs rounded-lg text-on-surface-variant hover:text-on-surface hover:bg-surface-container-high transition-all font-label-ui text-label-ui" data-path="solucoes" href="#">Soluções</a><a class="px-space-sm py-space-xs rounded-lg text-on-surface-variant hover:text-on-surface hover:bg-surface-container-high transition-all font-label-ui text-label-ui" data-path="como-funciona" href="#">Como Funciona</a><a class="px-space-sm py-space-xs rounded-lg text-on-surface-variant hover:text-on-surface hover:bg-surface-container-high transition-all font-label-ui text-label-ui" data-path="segmentos" href="#">Segmentos</a><a class="px-space-sm py-space-xs rounded-lg text-on-surface-variant hover:text-on-surface hover:bg-surface-container-high transition-all font-label-ui text-label-ui" data-path="sobre" href="#">Sobre</a><a class="px-space-sm py-space-xs rounded-lg text-on-surface-variant hover:text-on-surface hover:bg-surface-container-high transition-all font-label-ui text-label-ui" data-path="legal-lgpd" href="#">Legal &amp; LGPD</a></nav><div class="flex items-center gap-space-sm"><a class="hidden sm:inline-flex items-center px-space-md py-space-xs rounded-lg bg-surface-container hover:bg-surface-container-high text-on-surface hover:text-on-surface font-label-ui text-label-ui transition-all" data-path="diagnostico" href="#">Diagnóstico</a><a class="inline-flex items-center gap-space-xs px-space-md py-space-xs rounded-lg bg-tertiary-container hover:bg-tertiary text-on-tertiary-container hover:text-on-tertiary font-label-ui text-label-ui shadow-[0_0_16px_rgba(78,222,163,0.25)] transition-all" href="https://wa.me/5511999999999" rel="noopener noreferrer" target="_blank"><span class="material-symbols-outlined text-[18px]">chat</span><span>WhatsApp Executivo</span></a><div class="w-8 h-8 rounded-full bg-primary flex items-center justify-center"><span class="material-symbols-outlined text-on-primary text-[18px]">person</span></div></div></div></header><main class="w-full pt-20 bg-background"><div class="flex flex-col w-full text-on-background">
+<!-- Hero Section -->
+<section class="relative w-full overflow-hidden py-space-2xl bg-surface-container-lowest">
+<div class="absolute -top-32 -left-32 w-96 h-96 rounded-full bg-primary-container/15 blur-[120px] pointer-events-none"></div>
+<div class="absolute top-1/2 -right-24 w-96 h-96 rounded-full bg-secondary-container/15 blur-[140px] pointer-events-none"></div>
+<div class="max-w-7xl mx-auto px-margin relative z-10">
+<div class="grid grid-cols-1 lg:grid-cols-12 gap-space-xl items-center">
+<!-- Coluna Esquerda: Texto Hero & Chamada -->
+<div class="lg:col-span-7 flex flex-col gap-space-lg">
+<div class="inline-flex items-center gap-space-xs px-space-md py-1.5 rounded-full bg-surface-container-high w-fit shadow-sm">
+<span class="inline-block w-2 h-2 rounded-full bg-tertiary animate-pulse"></span>
+<span class="font-label-mono text-label-mono text-secondary uppercase tracking-wider text-[11px]">⚡ AUTOMAÇÃO INTELIGENTE &amp; AGENTES DE IA</span>
+</div>
+<h1 class="font-display-hero text-display-hero text-on-surface tracking-tight leading-none">
+            Menos tempo em tarefas manuais, <span class="text-secondary">mais tempo gerando receita.</span>
+</h1>
+<p class="font-body-lg text-body-lg text-on-surface-variant max-w-2xl">
+            Implantamos agentes de IA autônomos e fluxos inteligentes integrados aos seus sistemas atuais, reduzindo até 80% do trabalho operacional e repetitivo da sua equipe.
+          </p>
+<div class="flex flex-wrap items-center gap-space-md pt-space-xs">
+<a class="inline-flex items-center gap-space-sm px-space-lg py-3.5 rounded-xl bg-primary hover:bg-primary-fixed text-on-primary font-headline-sm text-headline-sm font-semibold shadow-lg shadow-primary-container/20 transition-all hover:scale-[1.02]" href="#diagnostico">
+<span class="material-symbols-outlined text-[20px]">smart_toy</span>
+<span>Automatizar Minha Empresa</span>
+</a>
+<a class="inline-flex items-center gap-space-xs px-space-lg py-3.5 rounded-xl bg-surface-container-high hover:bg-surface-bright text-on-surface font-label-ui text-label-ui transition-all" href="#solucoes">
+<span>Explorar Soluções</span>
+<span class="material-symbols-outlined text-[18px]">arrow_forward</span>
+</a>
+</div>
+<div class="grid grid-cols-3 gap-space-md pt-space-md">
+<div class="flex flex-col">
+<span class="font-headline-lg text-headline-lg text-secondary font-bold leading-tight">80%</span>
+<span class="font-body-sm text-body-sm text-outline">Queda em custos manuais repetitivos</span>
+</div>
+<div class="flex flex-col">
+<span class="font-headline-lg text-headline-lg text-tertiary font-bold leading-tight">4 seg.</span>
+<span class="font-body-sm text-body-sm text-outline">Tempo médio de resposta multicanal</span>
+</div>
+<div class="flex flex-col">
+<span class="font-headline-lg text-headline-lg text-on-surface font-bold leading-tight">99.4%</span>
+<span class="font-body-sm text-body-sm text-outline">Precisão contábil e de conciliação</span>
+</div>
+</div>
+</div>
+<!-- Coluna Direita: Mockup Tecnológico / Painel Executivo Interativo -->
+<div class="lg:col-span-5 relative">
+<div class="rounded-2xl bg-surface-container p-space-lg shadow-2xl relative overflow-hidden backdrop-blur-xl">
+<div class="flex items-center justify-between pb-space-sm">
+<div class="flex items-center gap-space-xs">
+<span class="w-3 h-3 rounded-full bg-error"></span>
+<span class="w-3 h-3 rounded-full bg-secondary-container"></span>
+<span class="w-3 h-3 rounded-full bg-tertiary"></span>
+<span class="ml-2 font-label-mono text-label-mono text-outline uppercase text-[10px]">Optus Runtime v3.4</span>
+</div>
+<div class="inline-flex items-center gap-1.5 px-2.5 py-0.5 rounded-full bg-tertiary/10 text-tertiary font-label-mono text-label-mono text-[10px]">
+<span class="w-1.5 h-1.5 rounded-full bg-tertiary animate-ping"></span>
+                2.570 it/s • LOTE ATIVO
+              </div>
+</div>
+<div class="space-y-space-md pt-space-sm">
+<!-- Card 1 -->
+<div class="p-space-md rounded-xl bg-surface-container-high hover:bg-surface-bright transition-all">
+<div class="flex items-center justify-between">
+<div class="flex items-center gap-space-xs">
+<span class="material-symbols-outlined text-secondary text-[20px]">account_balance</span>
+<span class="font-headline-sm text-headline-sm text-on-surface text-[15px]">Fluxo Financeiro Conciliado</span>
+</div>
+<span class="font-label-mono text-label-mono text-tertiary font-bold">+99.4%</span>
+</div>
+<p class="font-body-sm text-body-sm text-outline mt-1">Sincronização em tempo real entre ERP Totvs, SAP e 6 contas bancárias via Open Finance.</p>
+<div class="w-full bg-surface-container rounded-full h-1.5 mt-3 overflow-hidden">
+<div class="bg-secondary h-1.5 rounded-full" style="width: 96%"></div>
+</div>
+</div>
+<!-- Card 2 -->
+<div class="p-space-md rounded-xl bg-surface-container-high hover:bg-surface-bright transition-all">
+<div class="flex items-center justify-between">
+<div class="flex items-center gap-space-xs">
+<span class="material-symbols-outlined text-tertiary text-[20px]">chat</span>
+<span class="font-headline-sm text-headline-sm text-on-surface text-[15px]">Atendimento WhatsApp 24/7</span>
+</div>
+<span class="px-2 py-0.5 rounded bg-tertiary-container/30 text-tertiary font-label-mono text-label-mono text-[11px]">142 Leads Hoje</span>
+</div>
+<p class="font-body-sm text-body-sm text-outline mt-1">Agente conversacional de linguagem natural conectado ao CRM HubSpot &amp; RD Station.</p>
+<div class="flex items-center gap-space-xs mt-2 text-outline font-label-mono text-label-mono text-[11px]">
+<span class="material-symbols-outlined text-[14px] text-tertiary">check_circle</span>
+                  0 segundos de fila de espera
+                </div>
+</div>
+<!-- Card 3 -->
+<div class="p-space-md rounded-xl bg-surface-container-high hover:bg-surface-bright transition-all">
+<div class="flex items-center justify-between">
+<div class="flex items-center gap-space-xs">
+<span class="material-symbols-outlined text-primary text-[20px]">bolt</span>
+<span class="font-headline-sm text-headline-sm text-on-surface text-[15px]">Redução de Latência</span>
+</div>
+<span class="font-label-mono text-label-mono text-primary font-bold">12h → 4 seg.</span>
+</div>
+<div class="mt-2 flex items-center justify-between text-body-sm font-body-sm text-outline">
+<span>Extração de NF-e &amp; Pedido</span>
+<span class="text-on-surface font-label-mono text-label-mono">Autônomo</span>
+</div>
+</div>
+</div>
+<!-- Terminal status ticker -->
+<div class="mt-space-md p-space-sm rounded-lg bg-surface-container-lowest font-label-mono text-label-mono text-[11px] text-outline flex items-center justify-between">
+<span class="truncate">&gt; [AG_ORCHESTRATOR] 14 instâncias ativas sem fricção</span>
+<span class="text-tertiary">OK</span>
+</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Seção Comparativa (Problema vs Solução) -->
+<section class="py-space-2xl bg-surface">
+<div class="max-w-7xl mx-auto px-margin">
+<div class="flex flex-col items-center text-center mb-space-xl">
+<span class="px-space-md py-1 rounded-full bg-surface-container-high font-label-mono text-label-mono text-secondary uppercase tracking-widest text-[11px] mb-space-xs">DIAGNÓSTICO COMPARATIVO</span>
+<h2 class="font-headline-xl text-headline-xl text-on-surface">O Fim do Trabalho Repetitivo</h2>
+<p class="font-body-base text-body-base text-on-surface-variant max-w-xl mt-space-xs">Veja a transformação da sua operação quando tarefas humanas lentas são assumidas por agentes de inteligência artificial governados.</p>
+</div>
+<div class="grid grid-cols-1 lg:grid-cols-2 gap-space-xl items-stretch">
+<!-- Coluna 1: Gestão Manual & Fragmentada (Gargalos) -->
+<div class="p-space-xl rounded-2xl bg-surface-container-low flex flex-col justify-between shadow-sm">
+<div>
+<div class="flex items-center gap-space-sm mb-space-md">
+<div class="w-10 h-10 rounded-xl bg-error/15 flex items-center justify-center text-error">
+<span class="material-symbols-outlined text-[22px]">warning</span>
+</div>
+<div>
+<h3 class="font-headline-sm text-headline-sm text-on-surface">Gestão Manual &amp; Fragmentada</h3>
+<span class="font-label-mono text-label-mono text-error uppercase text-[11px]">Gargalo e Dreno Financeiro</span>
+</div>
+</div>
+<ul class="space-y-space-md text-on-surface-variant font-body-base text-body-base">
+<li class="flex items-start gap-space-sm">
+<span class="material-symbols-outlined text-error text-[20px] mt-0.5">close</span>
+<span><strong>Planilhas soltas e conciliações manuais:</strong> Horas perdidas conferindo extratos, gerando notas fiscais e cobrando clientes manualmente.</span>
+</li>
+<li class="flex items-start gap-space-sm">
+<span class="material-symbols-outlined text-error text-[20px] mt-0.5">close</span>
+<span><strong>Clientes esperando no WhatsApp:</strong> Leads quentes perdem o interesse pela demora em respostas nos horários de pico e fins de semana.</span>
+</li>
+<li class="flex items-start gap-space-sm">
+<span class="material-symbols-outlined text-error text-[20px] mt-0.5">close</span>
+<span><strong>Horas copiando dados entre sistemas:</strong> Erro humano recorrente na digitação de dados entre CRM, ERP e e-mails de fornecedores.</span>
+</li>
+<li class="flex items-start gap-space-sm">
+<span class="material-symbols-outlined text-error text-[20px] mt-0.5">close</span>
+<span><strong>Sobrecarga mental do time:</strong> Talentos estratégicos sufocados por rotinas burocráticas e retrabalho contínuo.</span>
+</li>
+</ul>
+</div>
+<div class="mt-space-lg p-space-md rounded-xl bg-surface-container text-outline font-label-mono text-label-mono text-xs flex items-center gap-space-xs">
+<span class="material-symbols-outlined text-error text-[18px]">trending_down</span>
+<span>Resultado: Escalar a empresa exige contratação linear e margens em queda contínua.</span>
+</div>
+</div>
+<!-- Coluna 2: Com a Optus Agent (Autonomia com IA) -->
+<div class="p-space-xl rounded-2xl bg-surface-container-high flex flex-col justify-between shadow-xl relative overflow-hidden">
+<div class="absolute top-0 right-0 w-64 h-64 bg-secondary/10 rounded-full blur-[80px] pointer-events-none"></div>
+<div class="relative z-10">
+<div class="flex items-center gap-space-sm mb-space-md">
+<div class="w-10 h-10 rounded-xl bg-tertiary/20 flex items-center justify-center text-tertiary">
+<span class="material-symbols-outlined text-[22px]">verified</span>
+</div>
+<div>
+<h3 class="font-headline-sm text-headline-sm text-on-surface">Com a Optus Agent</h3>
+<span class="font-label-mono text-label-mono text-tertiary uppercase text-[11px]">Autonomia e Eficiência Exponencial</span>
+</div>
+</div>
+<ul class="space-y-space-md text-on-surface font-body-base text-body-base">
+<li class="flex items-start gap-space-sm">
+<span class="material-symbols-outlined text-tertiary text-[20px] mt-0.5">check_circle</span>
+<span><strong>Fluxos ponta a ponta sem falha humana:</strong> Contas a pagar/receber, emissão de NF-e e conciliação bancária 100% automatizados.</span>
+</li>
+<li class="flex items-start gap-space-sm">
+<span class="material-symbols-outlined text-tertiary text-[20px] mt-0.5">check_circle</span>
+<span><strong>Atendimento humanizado 24/7:</strong> Agentes de IA que dialogam, tiram dúvidas técnicas, qualificam leads e agendam reuniões em segundos.</span>
+</li>
+<li class="flex items-start gap-space-sm">
+<span class="material-symbols-outlined text-tertiary text-[20px] mt-0.5">check_circle</span>
+<span><strong>Dashboards preditivos em tempo real no celular:</strong> Relatórios executivos consolidados chegam via mensagem sem necessidade de abrir planilhas.</span>
+</li>
+<li class="flex items-start gap-space-sm">
+<span class="material-symbols-outlined text-tertiary text-[20px] mt-0.5">check_circle</span>
+<span><strong>Equipe focada em receita:</strong> Seus profissionais liberados para negociar, criar novos produtos e fechar contratos de alto valor.</span>
+</li>
+</ul>
+</div>
+<div class="mt-space-lg p-space-md rounded-xl bg-surface-container-highest text-tertiary font-label-mono text-label-mono text-xs flex items-center gap-space-xs relative z-10">
+<span class="material-symbols-outlined text-tertiary text-[18px]">trending_up</span>
+<span>Impacto: Capacidade operacional multiplicada em até +400% mantendo a mesma folha de pagamento.</span>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Arquitetura de Serviços & Soluções (4 Pilares) -->
+<section class="py-space-2xl bg-surface-container-lowest" id="solucoes">
+<div class="max-w-7xl mx-auto px-margin">
+<div class="flex flex-col md:flex-row md:items-end justify-between mb-space-xl gap-space-md">
+<div>
+<span class="px-space-md py-1 rounded-full bg-surface-container-high font-label-mono text-label-mono text-primary uppercase tracking-widest text-[11px] mb-space-xs inline-block">NOSSAS SOLUÇÕES</span>
+<h2 class="font-headline-xl text-headline-xl text-on-surface">Arquitetura de Serviços Especializados</h2>
+</div>
+<p class="font-body-base text-body-base text-outline max-w-md">Módulos proprietários desenhados para se conectar à pilha tecnológica já utilizada pela sua organização.</p>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-space-lg">
+<!-- Pilar 1 -->
+<div class="p-space-lg rounded-2xl bg-surface-container hover:bg-surface-container-high transition-all flex flex-col justify-between group">
+<div>
+<div class="w-12 h-12 rounded-xl bg-primary/10 text-primary flex items-center justify-center mb-space-md group-hover:scale-110 transition-transform">
+<span class="material-symbols-outlined text-[28px]">account_tree</span>
+</div>
+<h3 class="font-headline-sm text-headline-sm text-on-surface mb-space-xs">Sistemas de Automação de Gestão</h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant">Pipelines estruturados para financeiro, estoque, compras, faturamento e BI com IA preditiva que antecipa demandas e inadimplências.</p>
+</div>
+<div class="pt-space-md flex items-center gap-space-xs text-primary font-label-mono text-label-mono text-xs">
+<span>ERP &amp; Financeiro</span>
+<span class="material-symbols-outlined text-[14px]">arrow_forward</span>
+</div>
+</div>
+<!-- Pilar 2 -->
+<div class="p-space-lg rounded-2xl bg-surface-container hover:bg-surface-container-high transition-all flex flex-col justify-between group">
+<div>
+<div class="w-12 h-12 rounded-xl bg-secondary/10 text-secondary flex items-center justify-center mb-space-md group-hover:scale-110 transition-transform">
+<span class="material-symbols-outlined text-[28px]">psychology</span>
+</div>
+<h3 class="font-headline-sm text-headline-sm text-on-surface mb-space-xs">Consultoria &amp; Agentes de IA Sob Medida</h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant">Diagnóstico de gargalos, curadoria e seleção de LLMs privadas e seguras, fine-tuning e capacitação executiva para uso corporativo.</p>
+</div>
+<div class="pt-space-md flex items-center gap-space-xs text-secondary font-label-mono text-label-mono text-xs">
+<span>LLMs Proprietárias</span>
+<span class="material-symbols-outlined text-[14px]">arrow_forward</span>
+</div>
+</div>
+<!-- Pilar 3 -->
+<div class="p-space-lg rounded-2xl bg-surface-container hover:bg-surface-container-high transition-all flex flex-col justify-between group">
+<div>
+<div class="w-12 h-12 rounded-xl bg-tertiary/10 text-tertiary flex items-center justify-center mb-space-md group-hover:scale-110 transition-transform">
+<span class="material-symbols-outlined text-[28px]">mark_chat_read</span>
+</div>
+<h3 class="font-headline-sm text-headline-sm text-on-surface mb-space-xs">Automação de Atendimento &amp; Vendas</h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant">Agentes com linguagem natural no WhatsApp e Instagram. Qualificação imediata do lead, cotações automáticas e agendamento no CRM.</p>
+</div>
+<div class="pt-space-md flex items-center gap-space-xs text-tertiary font-label-mono text-label-mono text-xs">
+<span>Conversão Omnichannel</span>
+<span class="material-symbols-outlined text-[14px]">arrow_forward</span>
+</div>
+</div>
+<!-- Pilar 4 -->
+<div class="p-space-lg rounded-2xl bg-surface-container hover:bg-surface-container-high transition-all flex flex-col justify-between group">
+<div>
+<div class="w-12 h-12 rounded-xl bg-secondary-fixed-dim/10 text-secondary-fixed-dim flex items-center justify-center mb-space-md group-hover:scale-110 transition-transform">
+<span class="material-symbols-outlined text-[28px]">hub</span>
+</div>
+<h3 class="font-headline-sm text-headline-sm text-on-surface mb-space-xs">Processos Ponta a Ponta &amp; Integrações</h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant">Conexão contínua entre bancos, ERPs legados, sistemas em nuvem e ferramentas de vendas via webhooks e APIs industriais criptografadas.</p>
+</div>
+<div class="pt-space-md flex items-center gap-space-xs text-secondary-fixed-dim font-label-mono text-label-mono text-xs">
+<span>APIs &amp; Webhooks</span>
+<span class="material-symbols-outlined text-[14px]">arrow_forward</span>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Metodologia de Implantação em 4 Etapas -->
+<section class="py-space-2xl bg-surface">
+<div class="max-w-7xl mx-auto px-margin">
+<div class="text-center max-w-2xl mx-auto mb-space-xl">
+<span class="px-space-md py-1 rounded-full bg-surface-container-high font-label-mono text-label-mono text-secondary uppercase tracking-widest text-[11px] mb-space-xs inline-block">MÉTODO ÁGIL DE VALOR</span>
+<h2 class="font-headline-xl text-headline-xl text-on-surface">Metodologia de Implantação em 4 Etapas</h2>
+<p class="font-body-base text-body-base text-on-surface-variant mt-space-xs">Sem projetos intermináveis. Entregamos os primeiros agentes e fluxos rodando em produção num ciclo seguro e validado.</p>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-space-md relative">
+<!-- Etapa 1 -->
+<div class="p-space-lg rounded-2xl bg-surface-container relative overflow-hidden flex flex-col justify-between">
+<div>
+<span class="font-headline-xl text-headline-xl text-outline/30 font-bold block mb-space-xs">01</span>
+<h3 class="font-headline-sm text-headline-sm text-on-surface mb-space-xs">Diagnóstico Operacional</h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant">Mapeamento minucioso dos maiores drenos de tempo da equipe e cálculo formal de ROI antes de qualquer codificação.</p>
+</div>
+<div class="mt-space-md pt-space-xs text-outline font-label-mono text-label-mono text-[11px]">Sprint 1: Mapeamento</div>
+</div>
+<!-- Etapa 2 -->
+<div class="p-space-lg rounded-2xl bg-surface-container relative overflow-hidden flex flex-col justify-between">
+<div>
+<span class="font-headline-xl text-headline-xl text-outline/30 font-bold block mb-space-xs">02</span>
+<h3 class="font-headline-sm text-headline-sm text-on-surface mb-space-xs">Arquitetura &amp; Planejamento</h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant">Definição da topologia de IA, segurança e isolamento de dados, governança LGPD e regras de negócios corporativas.</p>
+</div>
+<div class="mt-space-md pt-space-xs text-outline font-label-mono text-label-mono text-[11px]">Sprint 2: Blueprint</div>
+</div>
+<!-- Etapa 3 -->
+<div class="p-space-lg rounded-2xl bg-surface-container relative overflow-hidden flex flex-col justify-between">
+<div>
+<span class="font-headline-xl text-headline-xl text-secondary font-bold block mb-space-xs">03</span>
+<h3 class="font-headline-sm text-headline-sm text-on-surface mb-space-xs">Implantação Ágil</h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant">Conexão das ferramentas, APIs e LLMs em ciclos de 7 a 21 dias com testes assistidos e homologação executiva.</p>
+</div>
+<div class="mt-space-md pt-space-xs text-secondary font-label-mono text-label-mono text-[11px]">7 a 21 Dias de Go-Live</div>
+</div>
+<!-- Etapa 4 -->
+<div class="p-space-lg rounded-2xl bg-surface-container relative overflow-hidden flex flex-col justify-between">
+<div>
+<span class="font-headline-xl text-headline-xl text-outline/30 font-bold block mb-space-xs">04</span>
+<h3 class="font-headline-sm text-headline-sm text-on-surface mb-space-xs">Acompanhamento &amp; Evolução</h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant">Monitoramento contínuo de latência, refinamento dos prompts e expansão para novas áreas da empresa.</p>
+</div>
+<div class="mt-space-md pt-space-xs text-tertiary font-label-mono text-label-mono text-[11px]">Governança Contínua</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Mercados de Atuação / Segmentos -->
+<section class="py-space-2xl bg-surface-container-lowest">
+<div class="max-w-7xl mx-auto px-margin">
+<div class="text-center max-w-2xl mx-auto mb-space-xl">
+<span class="px-space-md py-1 rounded-full bg-surface-container-high font-label-mono text-label-mono text-tertiary uppercase tracking-widest text-[11px] mb-space-xs inline-block">VERSATILIDADE CORPORATIVA</span>
+<h2 class="font-headline-xl text-headline-xl text-on-surface">Setores que Já Operam em Alta Velocidade</h2>
+<p class="font-body-base text-body-base text-on-surface-variant mt-space-xs">Nossos agentes são parametrizados para as terminologias, regulações e fluxos específicos do seu nicho de negócio.</p>
+</div>
+<div class="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-5 gap-space-md">
+<div class="p-space-md rounded-xl bg-surface-container hover:bg-surface-container-high text-center flex flex-col items-center justify-center gap-2 transition-all">
+<span class="material-symbols-outlined text-[32px] text-secondary">shopping_cart</span>
+<span class="font-headline-sm text-headline-sm text-on-surface text-[14px]">Varejo &amp; E-commerce</span>
+</div>
+<div class="p-space-md rounded-xl bg-surface-container hover:bg-surface-container-high text-center flex flex-col items-center justify-center gap-2 transition-all">
+<span class="material-symbols-outlined text-[32px] text-tertiary">local_hospital</span>
+<span class="font-headline-sm text-headline-sm text-on-surface text-[14px]">Saúde &amp; Clínicas</span>
+</div>
+<div class="p-space-md rounded-xl bg-surface-container hover:bg-surface-container-high text-center flex flex-col items-center justify-center gap-2 transition-all">
+<span class="material-symbols-outlined text-[32px] text-primary">business_center</span>
+<span class="font-headline-sm text-headline-sm text-on-surface text-[14px]">Prestadores de Serviços</span>
+</div>
+<div class="p-space-md rounded-xl bg-surface-container hover:bg-surface-container-high text-center flex flex-col items-center justify-center gap-2 transition-all">
+<span class="material-symbols-outlined text-[32px] text-secondary">school</span>
+<span class="font-headline-sm text-headline-sm text-on-surface text-[14px]">Educação &amp; Cursos</span>
+</div>
+<div class="p-space-md rounded-xl bg-surface-container hover:bg-surface-container-high text-center flex flex-col items-center justify-center gap-2 transition-all">
+<span class="material-symbols-outlined text-[32px] text-tertiary">local_shipping</span>
+<span class="font-headline-sm text-headline-sm text-on-surface text-[14px]">Logística &amp; Distribuição</span>
+</div>
+<div class="p-space-md rounded-xl bg-surface-container hover:bg-surface-container-high text-center flex flex-col items-center justify-center gap-2 transition-all">
+<span class="material-symbols-outlined text-[32px] text-primary">gavel</span>
+<span class="font-headline-sm text-headline-sm text-on-surface text-[14px]">Jurídico &amp; Contábil</span>
+</div>
+<div class="p-space-md rounded-xl bg-surface-container hover:bg-surface-container-high text-center flex flex-col items-center justify-center gap-2 transition-all">
+<span class="material-symbols-outlined text-[32px] text-secondary">domain</span>
+<span class="font-headline-sm text-headline-sm text-on-surface text-[14px]">Imobiliárias</span>
+</div>
+<div class="p-space-md rounded-xl bg-surface-container hover:bg-surface-container-high text-center flex flex-col items-center justify-center gap-2 transition-all">
+<span class="material-symbols-outlined text-[32px] text-tertiary">factory</span>
+<span class="font-headline-sm text-headline-sm text-on-surface text-[14px]">Indústria &amp; Produção</span>
+</div>
+<div class="p-space-md rounded-xl bg-surface-container hover:bg-surface-container-high text-center flex flex-col items-center justify-center gap-2 transition-all">
+<span class="material-symbols-outlined text-[32px] text-primary">restaurant</span>
+<span class="font-headline-sm text-headline-sm text-on-surface text-[14px]">Food Service</span>
+</div>
+<div class="p-space-md rounded-xl bg-surface-container-high hover:bg-surface-bright text-center flex flex-col items-center justify-center gap-2 transition-all">
+<span class="material-symbols-outlined text-[32px] text-on-surface">tune</span>
+<span class="font-headline-sm text-headline-sm text-on-surface text-[14px]">Seu Segmento Também</span>
+</div>
+</div>
+</div>
+</section>
+<!-- Liderança e Autoridade (Fundador) -->
+<section class="py-space-2xl bg-surface">
+<div class="max-w-7xl mx-auto px-margin">
+<div class="p-space-xl rounded-2xl bg-surface-container-low">
+<div class="grid grid-cols-1 lg:grid-cols-12 gap-space-xl items-center">
+<div class="lg:col-span-4 flex flex-col items-center text-center lg:items-start lg:text-left">
+<div class="w-24 h-24 rounded-2xl bg-surface-container-high flex items-center justify-center text-secondary mb-space-md shadow-xl">
+<span class="font-display-hero text-display-hero leading-none text-secondary">JK</span>
+</div>
+<h3 class="font-headline-lg text-headline-lg text-on-surface">Jefferson Kaio Dias de Miranda</h3>
+<span class="font-label-mono text-label-mono text-secondary uppercase mt-1">Fundador &amp; Arquiteto-Chefe de IA</span>
+<p class="font-body-sm text-body-sm text-outline mt-space-sm">Especialista em orquestração de redes neurais corporativas e automação de fluxos executivos complexos.</p>
+</div>
+<div class="lg:col-span-8 grid grid-cols-1 md:grid-cols-3 gap-space-md">
+<div class="p-space-md rounded-xl bg-surface-container flex flex-col justify-between">
+<div>
+<span class="material-symbols-outlined text-secondary text-[24px] mb-space-xs">handshake</span>
+<h4 class="font-headline-sm text-headline-sm text-on-surface text-[16px] mb-1">Honestidade Radical</h4>
+<p class="font-body-sm text-body-sm text-on-surface-variant">Só recomendamos o que gera economia real. Se sua empresa ainda não precisa de IA, nós dizemos claramente.</p>
+</div>
+</div>
+<div class="p-space-md rounded-xl bg-surface-container flex flex-col justify-between">
+<div>
+<span class="material-symbols-outlined text-tertiary text-[24px] mb-space-xs">lock</span>
+<h4 class="font-headline-sm text-headline-sm text-on-surface text-[16px] mb-1">Segurança de Dados</h4>
+<p class="font-body-sm text-body-sm text-on-surface-variant">Isolamento criptográfico rigoroso sob a LGPD. Os dados da sua empresa nunca são usados para treinar modelos públicos.</p>
+</div>
+</div>
+<div class="p-space-md rounded-xl bg-surface-container flex flex-col justify-between">
+<div>
+<span class="material-symbols-outlined text-primary text-[24px] mb-space-xs">query_stats</span>
+<h4 class="font-headline-sm text-headline-sm text-on-surface text-[16px] mb-1">Foco Estrito em ROI</h4>
+<p class="font-body-sm text-body-sm text-on-surface-variant">Cada fluxo implantado possui indicador claro de retorno financeiro e horas humanas preservadas mês a mês.</p>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- FAQ (Perguntas Frequentes) -->
+<section class="py-space-2xl bg-surface-container-lowest">
+<div class="max-w-7xl mx-auto px-margin">
+<div class="text-center max-w-2xl mx-auto mb-space-xl">
+<span class="px-space-md py-1 rounded-full bg-surface-container-high font-label-mono text-label-mono text-secondary uppercase tracking-widest text-[11px] mb-space-xs inline-block">ESCLARECIMENTOS</span>
+<h2 class="font-headline-xl text-headline-xl text-on-surface">Perguntas Frequentes</h2>
+<p class="font-body-base text-body-base text-on-surface-variant mt-space-xs">Tire suas principais dúvidas sobre compatibilidade técnica, prazos e proteção de informações corporativas.</p>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-2 gap-space-md max-w-5xl mx-auto">
+<!-- FAQ 1 -->
+<div class="p-space-lg rounded-xl bg-surface-container flex flex-col justify-between">
+<h4 class="font-headline-sm text-headline-sm text-on-surface text-[16px] mb-space-xs">A Optus Agent funciona com os sistemas que já usamos hoje?</h4>
+<p class="font-body-sm text-body-sm text-on-surface-variant">Sim. Nossos agentes operam por meio de APIs, webhooks e robôs de interface (RPA quando necessário), conectando-se a ERPs como Totvs, SAP, Omie, Bling, CRMs e bancos comerciais sem exigir troca de software.</p>
+</div>
+<!-- FAQ 2 -->
+<div class="p-space-lg rounded-xl bg-surface-container flex flex-col justify-between">
+<h4 class="font-headline-sm text-headline-sm text-on-surface text-[16px] mb-space-xs">Qual é o prazo típico para ter os primeiros agentes operando?</h4>
+<p class="font-body-sm text-body-sm text-on-surface-variant">Nossa metodologia entrega a primeira automação em produção entre 7 e 21 dias após o diagnóstico aprovado, garantindo retorno veloz e impacto imediato no dia a dia da operação.</p>
+</div>
+<!-- FAQ 3 -->
+<div class="p-space-lg rounded-xl bg-surface-container flex flex-col justify-between">
+<h4 class="font-headline-sm text-headline-sm text-on-surface text-[16px] mb-space-xs">Como vocês evitam que a IA 'alucine' ou passe informações erradas?</h4>
+<p class="font-body-sm text-body-sm text-on-surface-variant">Utilizamos arquitetura RAG (Retrieval-Augmented Generation) com bases de conhecimento fechadas, guardrails estritos e travas de segurança. Caso uma pergunta fuja do escopo homologado, o agente transfere imediatamente a conversa para um atendente humano.</p>
+</div>
+<!-- FAQ 4 -->
+<div class="p-space-lg rounded-xl bg-surface-container flex flex-col justify-between">
+<h4 class="font-headline-sm text-headline-sm text-on-surface text-[16px] mb-space-xs">Nossos dados internos ficam protegidos e em conformidade com a LGPD?</h4>
+<p class="font-body-sm text-body-sm text-on-surface-variant">Totalmente. Todos os fluxos seguem a Lei Geral de Proteção de Dados (Lei 13.709/2018). As instâncias utilizam criptografia em repouso e em trânsito com garantias contratuais de não compartilhamento com provedores externos para retreino.</p>
+</div>
+<!-- FAQ 5 -->
+<div class="p-space-lg rounded-xl bg-surface-container flex flex-col justify-between">
+<h4 class="font-headline-sm text-headline-sm text-on-surface text-[16px] mb-space-xs">Qual é a estrutura de investimento da solução?</h4>
+<p class="font-body-sm text-body-sm text-on-surface-variant">Trabalhamos com uma taxa de setup de arquitetura e implantação inicial, somada a uma assinatura mensal de monitoramento, suporte proativo e governança técnica contínua, sempre dimensionada ao ganho financeiro direto do cliente.</p>
+</div>
+<!-- FAQ 6 -->
+<div class="p-space-lg rounded-xl bg-surface-container flex flex-col justify-between">
+<h4 class="font-headline-sm text-headline-sm text-on-surface text-[16px] mb-space-xs">Existe suporte se houver mudanças em nossas regras ou APIs?</h4>
+<p class="font-body-sm text-body-sm text-on-surface-variant">Sim, oferecemos sustentação contínua de engenharia. Nossos especialistas monitoram latência, versões de conectores e adaptam prontamente os fluxos sempre que o seu negócio expandir ou alterar políticas comerciais.</p>
+</div>
+</div>
+</div>
+</section>
+<!-- Formulário de Diagnóstico Gratuito & Lead Generation -->
+<section class="py-space-2xl bg-surface" id="diagnostico">
+<div class="max-w-7xl mx-auto px-margin">
+<div class="grid grid-cols-1 lg:grid-cols-12 gap-space-xl items-center">
+<!-- Coluna Esquerda: Argumentação -->
+<div class="lg:col-span-5 flex flex-col gap-space-md">
+<div class="inline-flex items-center gap-space-xs px-space-md py-1 rounded-full bg-surface-container-high w-fit">
+<span class="material-symbols-outlined text-secondary text-[16px]">verified_user</span>
+<span class="font-label-mono text-label-mono text-secondary uppercase text-[11px]">SESSÃO EXECUTIVA DE 30 MIN</span>
+</div>
+<h2 class="font-headline-xl text-headline-xl text-on-surface">Receba um Diagnóstico de IA Gratuito para a sua Empresa</h2>
+<p class="font-body-base text-body-base text-on-surface-variant">
+            Em nossa sessão, avaliamos seu fluxo operacional atual, apontamos exatamente onde a IA pode economizar horas da sua equipe e apresentamos um plano de implantação sob medida.
+          </p>
+<div class="space-y-space-sm pt-space-xs font-body-sm text-body-sm text-on-surface">
+<div class="flex items-center gap-space-xs">
+<span class="material-symbols-outlined text-tertiary text-[20px]">check_circle</span>
+<span>Resposta executiva em menos de 15 minutos em horário comercial</span>
+</div>
+<div class="flex items-center gap-space-xs">
+<span class="material-symbols-outlined text-tertiary text-[20px]">check_circle</span>
+<span>Análise preliminar de viabilidade e estimativa de ROI</span>
+</div>
+<div class="flex items-center gap-space-xs">
+<span class="material-symbols-outlined text-tertiary text-[20px]">check_circle</span>
+<span>Total confidencialidade protegida por termo de sigilo</span>
+</div>
+</div>
+</div>
+<!-- Coluna Direita: Formulário -->
+<div class="lg:col-span-7">
+<div class="p-space-xl rounded-2xl bg-surface-container shadow-2xl">
+<form class="space-y-space-md" id="leadForm" onsubmit="event.preventDefault(); window.submitLeadToWhatsApp();">
+<div class="grid grid-cols-1 sm:grid-cols-2 gap-space-md">
+<div>
+<label class="block font-label-mono text-label-mono text-on-surface text-[12px] uppercase mb-1.5">Seu Nome *</label>
+<input class="w-full px-space-md py-2.5 rounded-lg bg-surface-container-low text-on-surface text-body-sm font-body-sm focus:outline-none focus:bg-surface-container-high transition-all" id="leadName" placeholder="Ex.: Rodrigo Silveira" required="" type="text"/>
+</div>
+<div>
+<label class="block font-label-mono text-label-mono text-on-surface text-[12px] uppercase mb-1.5">Nome da Empresa *</label>
+<input class="w-full px-space-md py-2.5 rounded-lg bg-surface-container-low text-on-surface text-body-sm font-body-sm focus:outline-none focus:bg-surface-container-high transition-all" id="leadCompany" placeholder="Ex.: Logística Alpha" required="" type="text"/>
+</div>
+</div>
+<div class="grid grid-cols-1 sm:grid-cols-2 gap-space-md">
+<div>
+<label class="block font-label-mono text-label-mono text-on-surface text-[12px] uppercase mb-1.5">WhatsApp Executivo *</label>
+<input class="w-full px-space-md py-2.5 rounded-lg bg-surface-container-low text-on-surface text-body-sm font-body-sm focus:outline-none focus:bg-surface-container-high transition-all" id="leadPhone" placeholder="(11) 99999-9999" required="" type="tel"/>
+</div>
+<div>
+<label class="block font-label-mono text-label-mono text-on-surface text-[12px] uppercase mb-1.5">E-mail Corporativo *</label>
+<input class="w-full px-space-md py-2.5 rounded-lg bg-surface-container-low text-on-surface text-body-sm font-body-sm focus:outline-none focus:bg-surface-container-high transition-all" id="leadEmail" placeholder="rodrigo@empresa.com.br" required="" type="email"/>
+</div>
+</div>
+<div class="grid grid-cols-1 sm:grid-cols-2 gap-space-md">
+<div>
+<label class="block font-label-mono text-label-mono text-on-surface text-[12px] uppercase mb-1.5">Segmento de Atuação *</label>
+<select class="w-full px-space-md py-2.5 rounded-lg bg-surface-container-low text-on-surface text-body-sm font-body-sm focus:outline-none focus:bg-surface-container-high transition-all" id="leadSegment" required="">
+<option disabled="" selected="" value="">Selecione um segmento</option>
+<option value="Varejo / E-commerce">Varejo &amp; E-commerce</option>
+<option value="Saúde e Clínicas">Saúde &amp; Clínicas</option>
+<option value="Prestação de Serviços">Prestadores de Serviços</option>
+<option value="Educação e Treinamentos">Educação &amp; Cursos</option>
+<option value="Logística e Transporte">Logística &amp; Distribuição</option>
+<option value="Jurídico / Financeiro">Jurídico &amp; Contábil</option>
+<option value="Imobiliário">Imobiliárias</option>
+<option value="Indústria">Indústria &amp; Produção</option>
+<option value="Outro Segmento">Outro Segmento</option>
+</select>
+</div>
+<div>
+<label class="block font-label-mono text-label-mono text-on-surface text-[12px] uppercase mb-1.5">Principal Gargalo Atual</label>
+<input class="w-full px-space-md py-2.5 rounded-lg bg-surface-container-low text-on-surface text-body-sm font-body-sm focus:outline-none focus:bg-surface-container-high transition-all" id="leadPain" placeholder="Ex.: Demora no WhatsApp, conciliação manual..." type="text"/>
+</div>
+</div>
+<div class="flex items-start gap-space-xs pt-1">
+<input class="mt-1 w-4 h-4 rounded bg-surface-container-low" id="leadConsent" required="" type="checkbox"/>
+<label class="font-body-sm text-body-sm text-outline" for="leadConsent">
+                  Concordo com a coleta de dados e declaro ter lido a <a class="text-secondary underline" href="#governanca">Política de Privacidade</a> segundo a LGPD (Lei 13.709/2018).
+                </label>
+</div>
+<button class="w-full py-3.5 px-space-lg rounded-xl bg-tertiary-container hover:bg-tertiary text-on-tertiary-container hover:text-on-tertiary font-headline-sm text-headline-sm font-bold flex items-center justify-center gap-space-sm shadow-lg shadow-tertiary-container/20 transition-all" type="submit">
+<span class="material-symbols-outlined text-[20px]">chat</span>
+<span>Enviar via WhatsApp Oficial</span>
+</button>
+</form>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Área de Governança & Conformidade Legal (Meta & LGPD) -->
+<section class="py-space-2xl bg-surface-container-lowest" id="governanca">
+<div class="max-w-7xl mx-auto px-margin">
+<div class="flex flex-col mb-space-lg">
+<span class="px-space-md py-1 rounded-full bg-surface-container-high font-label-mono text-label-mono text-outline uppercase tracking-widest text-[11px] mb-space-xs inline-block w-fit">COMPLIANCE &amp; LGPD</span>
+<h2 class="font-headline-lg text-headline-lg text-on-surface">Central de Governança &amp; Proteção de Dados</h2>
+<p class="font-body-sm text-body-sm text-outline mt-1">Transparência jurídica completa em conformidade com as diretrizes da Meta Platforms e com a Lei nº 13.709/2018 (LGPD).</p>
+</div>
+<!-- Abas de Navegação Jurídica -->
+<div class="flex items-center gap-space-xs mb-space-md overflow-x-auto pb-2">
+<button class="legal-tab px-space-md py-2 rounded-lg bg-surface-container text-secondary font-label-mono text-label-mono text-xs uppercase" id="tabBtn-privacidade" onclick="switchTab('privacidade')">Política de Privacidade</button>
+<button class="legal-tab px-space-md py-2 rounded-lg bg-surface-container-low text-on-surface-variant hover:text-on-surface font-label-mono text-label-mono text-xs uppercase" id="tabBtn-termos" onclick="switchTab('termos')">Termos de Uso</button>
+<button class="legal-tab px-space-md py-2 rounded-lg bg-surface-container-low text-on-surface-variant hover:text-on-surface font-label-mono text-label-mono text-xs uppercase" id="tabBtn-exclusao" onclick="switchTab('exclusao')">Exclusão de Dados</button>
+</div>
+<!-- Conteúdo das Abas -->
+<div class="p-space-lg rounded-2xl bg-surface-container text-on-surface-variant font-body-sm text-body-sm">
+<!-- Aba 1: Privacidade -->
+<div class="space-y-space-md" id="tabContent-privacidade">
+<div class="flex items-center justify-between pb-space-xs">
+<span class="font-headline-sm text-headline-sm text-on-surface text-[17px]">Política de Privacidade &amp; Tratamento de Dados (LGPD)</span>
+<span class="text-outline font-label-mono text-label-mono text-[11px]">Última atualização: Fevereiro/2025</span>
+</div>
+<p>A <strong>Optus Agent Tecnologia e Automação LTDA</strong> (CNPJ: 62.486.199/0001-67), com sede na Alameda Rio Negro, Barueri - SP, atua como controladora e operadora no processamento de informações no âmbito de suas soluções de inteligência artificial.</p>
+<div class="grid grid-cols-1 md:grid-cols-2 gap-space-md pt-space-xs">
+<div class="p-space-md rounded-xl bg-surface-container-high">
+<h5 class="text-on-surface font-headline-sm text-headline-sm text-[14px] mb-1">1. Dados Coletados via Meta &amp; WhatsApp</h5>
+<p class="text-outline">Coletamos exclusivamente número de telefone, identificador único de usuário WhatsApp, nome corporativo e metadados de conversação estritamente necessários para viabilizar as automações e respostas em tempo real.</p>
+</div>
+<div class="p-space-md rounded-xl bg-surface-container-high">
+<h5 class="text-on-surface font-headline-sm text-headline-sm text-[14px] mb-1">2. Não Compartilhamento para Treino</h5>
+<p class="text-outline">Nenhum dado trafegado em nossas aplicações de clientes é utilizado para treinar modelos abertos (open-source) ou repassado a terceiros sem prévia autorização e convênio formal de anonimização.</p>
+</div>
+</div>
+</div>
+<!-- Aba 2: Termos de Uso -->
+<div class="hidden space-y-space-md" id="tabContent-termos">
+<div class="flex items-center justify-between pb-space-xs">
+<span class="font-headline-sm text-headline-sm text-on-surface text-[17px]">Termos e Condições Gerais de Uso</span>
+<span class="text-outline font-label-mono text-label-mono text-[11px]">Vigência Corporativa</span>
+</div>
+<p>O acesso e uso dos ambientes, fluxos e APIs da Optus Agent pressupõem a adesão irrestrita aos presentes termos corporativos:</p>
+<ul class="list-disc pl-space-lg space-y-2 text-outline">
+<li>Os agentes de IA devem ser utilizados em estrita conformidade com as legislações brasileiras e diretrizes de uso ético de IA.</li>
+<li>É terminantemente proibido o envio de spam, conteúdo difamatório, ilícito ou tentativa de engenharia reversa nos prompts e pipelines de orquestração proprietários.</li>
+<li>A responsabilidade pela precisão das decisões corporativas tomadas a partir de dados consolidados permanece sob governança da liderança da organização contratante.</li>
+</ul>
+</div>
+<!-- Aba 3: Exclusão de Dados -->
+<div class="hidden space-y-space-md" id="tabContent-exclusao">
+<div class="flex items-center justify-between pb-space-xs">
+<span class="font-headline-sm text-headline-sm text-on-surface text-[17px]">Instruções de Exclusão de Dados do Usuário (User Data Deletion Callback)</span>
+<span class="text-tertiary font-label-mono text-label-mono text-[11px]">Direito do Titular Art. 18 LGPD</span>
+</div>
+<p>Em conformidade com as políticas para desenvolvedores da Meta e a LGPD (Lei nº 13.709/2018), qualquer titular de dados pode solicitar a eliminação completa e irrevogável de seus registros e histórico de interações.</p>
+<div class="p-space-md rounded-xl bg-surface-container-high space-y-2">
+<p class="text-on-surface font-semibold">Como solicitar a eliminação:</p>
+<p class="text-outline">Envie um e-mail formal para <strong>optusagent.ia@gmail.com</strong> com o assunto "Solicitação de Exclusão de Dados - [Seu Telefone/E-mail]", informando seu número de WhatsApp com DDD e nome da empresa.</p>
+<p class="text-outline font-label-mono text-label-mono text-xs">Prazo regulamentar de conclusão e confirmação: até 15 dias corridos.</p>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Botão Flutuante de WhatsApp -->
+<a class="fixed bottom-6 right-6 z-50 flex items-center gap-space-xs px-space-md py-3 rounded-full bg-tertiary-container text-on-tertiary-container shadow-2xl hover:bg-tertiary hover:scale-105 transition-all" href="https://wa.me/5511999999999" rel="noopener noreferrer" target="_blank">
+<span class="material-symbols-outlined text-[24px]">chat</span>
+<span class="font-headline-sm text-headline-sm text-[14px] font-bold">Falar com Especialista</span>
+</a>
+<!-- Banner de Cookies Discreto -->
+<div class="fixed bottom-4 left-4 right-4 md:left-8 md:right-auto md:max-w-md z-40 p-space-md rounded-xl bg-surface-container/95 backdrop-blur-xl shadow-2xl flex flex-col gap-space-xs" id="cookieBanner">
+<div class="flex items-center justify-between">
+<div class="flex items-center gap-space-xs text-secondary font-label-mono text-label-mono text-[11px]">
+<span class="material-symbols-outlined text-[16px]">cookie</span>
+<span>Privacidade &amp; Cookies</span>
+</div>
+<button class="text-outline hover:text-on-surface" onclick="dismissCookies()">
+<span class="material-symbols-outlined text-[18px]">close</span>
+</button>
+</div>
+<p class="font-body-sm text-body-sm text-outline">Utilizamos cookies estritamente necessários e métricas de desempenho para aprimorar sua experiência técnica em nossa plataforma.</p>
+<div class="flex items-center gap-space-xs pt-1">
+<button class="px-space-sm py-1 rounded bg-surface-container-high text-on-surface font-label-mono text-label-mono text-[11px] hover:bg-surface-bright" onclick="dismissCookies()">Apenas Essenciais</button>
+<button class="px-space-sm py-1 rounded bg-primary text-on-primary font-label-mono text-label-mono text-[11px] font-semibold hover:bg-primary-fixed" onclick="dismissCookies()">Aceitar Todos</button>
+</div>
+</div>
+<script>
+    // Gerenciamento de abas legais
+    function switchTab(tabId) {
+      const tabs = ['privacidade', 'termos', 'exclusao'];
+      tabs.forEach(t => {
+        const content = document.getElementById('tabContent-' + t);
+        const btn = document.getElementById('tabBtn-' + t);
+        if (content && btn) {
+          if (t === tabId) {
+            content.classList.remove('hidden');
+            btn.classList.remove('bg-surface-container-low', 'text-on-surface-variant');
+            btn.classList.add('bg-surface-container', 'text-secondary');
+          } else {
+            content.classList.add('hidden');
+            btn.classList.remove('bg-surface-container', 'text-secondary');
+            btn.classList.add('bg-surface-container-low', 'text-on-surface-variant');
+          }
+        }
+      });
+    }
+
+    // Envio do formulário de diagnóstico para o WhatsApp oficial
+    function submitLeadToWhatsApp() {
+      const name = document.getElementById('leadName').value;
+      const company = document.getElementById('leadCompany').value;
+      const phone = document.getElementById('leadPhone').value;
+      const email = document.getElementById('leadEmail').value;
+      const segment = document.getElementById('leadSegment').value;
+      const pain = document.getElementById('leadPain').value;
+
+      const message = `*Solicitação de Diagnóstico de IA - Optus Agent*%0A` +
+        `👤 *Nome:* ${encodeURIComponent(name)}%0A` +
+        `🏢 *Empresa:* ${encodeURIComponent(company)}%0A` +
+        `📱 *WhatsApp:* ${encodeURIComponent(phone)}%0A` +
+        `✉️ *E-mail:* ${encodeURIComponent(email)}%0A` +
+        `🎯 *Segmento:* ${encodeURIComponent(segment)}%0A` +
+        `⚠️ *Gargalo:* ${encodeURIComponent(pain || 'Não especificado')}`;
+
+      window.open(`https://wa.me/5511999999999?text=${message}`, '_blank');
+    }
+
+    // Fechar banner de cookies
+    function dismissCookies() {
+      const banner = document.getElementById('cookieBanner');
+      if (banner) banner.style.display = 'none';
+    }
+  </script>
+</div></main><footer class="w-full bg-surface-container-lowest py-space-2xl text-on-surface-variant"><div class="max-w-7xl mx-auto px-margin flex flex-col gap-space-xl"><div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-space-xl"><div class="flex flex-col gap-space-sm"><div class="flex items-center gap-space-sm"><div class="w-8 h-8 rounded-lg bg-surface-container flex items-center justify-center text-secondary"><span class="material-symbols-outlined text-[20px]">hub</span></div><span class="font-headline-sm text-headline-sm text-on-surface">OPTUS<span class="text-secondary">.AGENT</span></span></div><p class="font-body-sm text-body-sm text-outline">Plataforma de inteligência artificial aplicada e governança de agentes autônomos para automação empresarial de alta performance.</p><div class="flex items-center gap-space-xs text-outline font-label-mono text-label-mono"><span class="inline-block w-2 h-2 rounded-full bg-tertiary animate-pulse"></span><span>Operação LATAM &amp; Enterprise Grid Ativo</span></div></div><div class="flex flex-col gap-space-xs"><span class="font-label-mono text-label-mono text-on-surface uppercase">Navegação Institucional</span><a class="font-body-sm text-body-sm text-on-surface-variant hover:text-on-surface transition-colors" data-path="inicio" href="#">Início</a><a class="font-body-sm text-body-sm text-on-surface-variant hover:text-on-surface transition-colors" data-path="solucoes" href="#">Soluções &amp; Agentes</a><a class="font-body-sm text-body-sm text-on-surface-variant hover:text-on-surface transition-colors" data-path="como-funciona" href="#">Metodologia &amp; Integração</a><a class="font-body-sm text-body-sm text-on-surface-variant hover:text-on-surface transition-colors" data-path="segmentos" href="#">Setores Corporativos</a><a class="font-body-sm text-body-sm text-on-surface-variant hover:text-on-surface transition-colors" data-path="diagnostico" href="#">Diagnóstico de Maturidade</a></div><div class="flex flex-col gap-space-xs"><span class="font-label-mono text-label-mono text-on-surface uppercase">Compliance &amp; Segurança</span><a class="font-body-sm text-body-sm text-on-surface-variant hover:text-on-surface transition-colors" data-path="legal-lgpd" href="#">Central de Privacidade &amp; LGPD</a><a class="font-body-sm text-body-sm text-on-surface-variant hover:text-on-surface transition-colors" data-path="termos-de-uso" href="#">Termos e Condições de Uso</a><a class="font-body-sm text-body-sm text-on-surface-variant hover:text-on-surface transition-colors" data-path="politicas-privacidade" href="#">Políticas de Privacidade</a><a class="font-body-sm text-body-sm text-on-surface-variant hover:text-on-surface transition-colors" data-path="exclusao-dados" href="#">Solicitação de Exclusão de Dados</a></div><div class="flex flex-col gap-space-xs"><span class="font-label-mono text-label-mono text-on-surface uppercase">Dados Oficiais &amp; Contato</span><p class="font-body-sm text-body-sm text-outline">Razão Social: Optus Agent Tecnologia e Automação LTDA</p><p class="font-body-sm text-body-sm text-outline">CNPJ: 62.486.199/0001-67</p><p class="font-body-sm text-body-sm text-outline">Localização: Alameda Rio Negro, Alphaville Industrial, Barueri - SP, CEP 06454-000</p><p class="font-body-sm text-body-sm text-outline">E-mail: contato@optusagent.com.br</p></div></div><div class="pt-space-md flex flex-col md:flex-row items-center justify-between gap-space-md text-outline font-body-sm text-body-sm"><p>© 2025 Optus Agent. Todos os direitos reservados. Governança e Automação em IA sob a LGPD (Lei nº 13.709/2018).</p><div class="flex items-center gap-space-md"><span class="material-symbols-outlined text-[18px] text-tertiary">verified_user</span><span class="font-label-mono text-label-mono">ISO/IEC 27001 &amp; LGPD Ready</span></div></div></div></footer></body></html>
